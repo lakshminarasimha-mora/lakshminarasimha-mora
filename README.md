@@ -1,16 +1,43 @@
-## Hi there 👋
+## Hi I'm Mora Lakshmi Narasimha
+ Aspiring Java Full Stack Developer.
 
-<!--
-**lakshminarasimha-mora/lakshminarasimha-mora** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ Passionate about building responsive web applications and efficient backend systems.
 
-Here are some ideas to get you started:
+ Continuously learning and improving my development skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack :
+
+Frontend: HTML, CSS, JavaScript
+
+Backend: Java
+
+Database: MySQL
+
+Tools: Git, GitHub, NetBeans
+
+## Projects :
+
+Travel Management System : 
+Developed a user-friendly travel website with package listings, galleries, and contact modules, focusing on clean UI and real-world usability.
+
+Production Planning and Control System : 
+Designed a system to manage production planning, scheduling, and resource control, helping improve workflow efficiency and production tracking.
+
+Security-Based Image Encryption Project : 
+Implemented a double encryption technique for secure image storage and sharing as part of an internship project.
+
+## Currently Learning : 
+
+Java Full Stack Development
+
+Backend integration with databases
+
+Spring Boot (beginner level)
+
+## Connect With Me
+
+GitHub: https://github.com/lakshminarasimha-mora
+
+LinkedIn: https://linkedin.com/in/lakshminarasimha-mora
+
+## Feel free to explore my repositories and connect with me!
